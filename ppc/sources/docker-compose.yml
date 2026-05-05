@@ -1,0 +1,10 @@
+services:
+  so_much_cry:
+    build: .
+    ports:
+      - "1337:1337"
+    environment:
+      PORT: "1337"
+      ROUNDS: "1000"
+      TIMEOUT: "120"
+      MIN_WINRATE: "0.75"
